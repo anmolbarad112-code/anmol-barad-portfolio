@@ -137,15 +137,17 @@ footer a:hover{color:var(--a)}
 @media(max-width:560px){.skills,.grid{grid-template-columns:1fr;columns:1}.card{min-height:230px}.stats{gap:10px}.stats div{padding:16px 12px}.stats strong{font-size:26px}.hero h1{letter-spacing:-2px}.contact{padding:60px 20px}footer{justify-content:center;text-align:center}}
 @media(hover:none){.project .info{opacity:1;transform:none}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv,.line>span{opacity:1;transform:none}}
-/* Californian Signature Font */
 @font-face {
-  font-family: 'Californian Signature';
-  src: url('./assets/Californian Signature.otf') format('opentype');
+  font-family: "CalifornianSignature";
+  src: url("./assets/Californian%20Signature.otf") format("opentype");
   font-weight: normal;
   font-style: normal;
 }
 
-.hero-copy h1 {
-  font-family: 'Californian Signature', cursive !important;
-  font-weight: normal;
+.hero h1,
+.hero h1 .line,
+.hero h1 .line span {
+  font-family: "CalifornianSignature", cursive !important;
+  font-weight: normal !important;
+  letter-spacing: 0;
 }

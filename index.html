@@ -1,113 +1,57 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Anmol Barad — Creative Portfolio</title>
-<meta name="description" content="Anmol Barad — Graphic Designer, Video Editor, 3D Artist and Animator.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
-</head>
-<body>
-<div class="progress"></div>
-<div class="orb orb1"></div><div class="orb orb2"></div>
+```html
+<div class="grid" id="grid">
 
-<header class="nav">
-  <a href="#home" class="brand">AB<span>.</span></a>
-  <nav class="nav-links">
-    <a href="#about">About</a><a href="#skills">Skills</a><a href="#portfolio">Portfolio</a><a href="#contact">Contact</a>
-  </nav>
-  <a href="#contact" class="btn btn-primary nav-cta">Let's Work Together</a>
-  <button class="menu-btn" type="button" aria-label="Open Menu" aria-expanded="false"><i></i><i></i></button>
-</header>
-
-<main>
-<section id="home" class="hero">
-  <div class="hero-copy">
-    <p class="eyebrow rv" style="--i:0"><b></b> Creative Visual Artist</p>
-    <h1><span class="line"><span>Anmol</span></span><span class="line"><span class="grad">Barad</span></span></h1>
-    <p class="hero-role rv" style="--i:3">Graphic Designer · Video Editor · 3D Artist · Animator</p>
-    <p class="hero-text rv" style="--i:4">I turn ideas into visuals that people remember — from bold graphic designs and cinematic edits to detailed 3D worlds and animation.</p>
-    <div class="hero-actions rv" style="--i:5">
-      <a href="#portfolio" class="btn btn-primary">View My Work <span>↗</span></a>
-      <a href="#contact" class="btn btn-ghost">Contact Me <span>↗</span></a>
+  <!-- GRAPHIC DESIGN -->
+  <article class="work-card" data-category="graphic">
+    <img src="independence-day.jpg" alt="Independence Day Creative">
+    <div class="work-info">
+      <h3>Independence Day Creative</h3>
+      <p>Social Media Design</p>
     </div>
-  </div>
-  <div class="hero-art rv" style="--i:3">
-    <div class="ab">AB</div>
-    <svg class="spin" viewBox="0 0 200 200"><defs><path id="c" d="M100,100 m-80,0 a80,80 0 1,1 160,0 a80,80 0 1,1 -160,0"/></defs><text><textPath href="#c">GRAPHIC DESIGN • VIDEO EDITING • 3D ART • ANIMATION • </textPath></text></svg>
-    <div class="social">
-      <a href="#" aria-label="Instagram">IG</a><a href="#" aria-label="Behance">Be</a><a href="mailto:anmolbaradwork@gmail.com" aria-label="Email">@</a>
+  </article>
+
+  <article class="work-card" data-category="graphic">
+    <img src="mini-cooper.jpg" alt="Mini Cooper Design">
+    <div class="work-info">
+      <h3>Mini Cooper</h3>
+      <p>Automotive Creative</p>
     </div>
-  </div>
-</section>
+  </article>
 
-<div class="marquee"><div class="track">
-  <span>Graphic Design</span><i>✦</i><span>Video Editing</span><i>✦</i><span>3D Art</span><i>✦</i><span>Animation</span><i>✦</i>
-  <span>Graphic Design</span><i>✦</i><span>Video Editing</span><i>✦</i><span>3D Art</span><i>✦</i><span>Animation</span><i>✦</i>
-</div></div>
-
-<section id="about" class="section">
-  <p class="label rv">About Me</p>
-  <div class="about-grid">
-    <h2 class="big rv">Designing Visuals. Creating <em>Impact.</em></h2>
-    <div class="about-copy rv" style="--i:1">
-      <p>Hi, I'm <strong>Anmol Barad</strong> — a creative visual artist focused on Graphic Design, Video Editing, 3D Art and Animation.</p>
-      <p>I love turning ideas into impactful visual experiences that connect with people and leave a lasting impression.</p>
-      <div class="stats">
-        <div><strong><span data-count="50">0</span>+</strong><small>Projects</small></div>
-        <div><strong><span data-count="4">0</span>+</strong><small>Years Experience</small></div>
-        <div><strong><span data-count="30">0</span>+</strong><small>Happy Clients</small></div>
-      </div>
+  <article class="work-card" data-category="graphic">
+    <img src="sprite-poster.jpg" alt="Sprite Advertisement">
+    <div class="work-info">
+      <h3>Sprite Advertisement</h3>
+      <p>Product Poster Design</p>
     </div>
-  </div>
-</section>
+  </article>
 
-<section id="skills" class="section">
-  <p class="label rv">What I Do</p>
-  <div class="skills">
-    <article class="card rv" style="--i:0"><em>01</em><h3>Graphic Design</h3><p>Social media creatives, advertising posters, product visuals and visual compositions.</p></article>
-    <article class="card rv" style="--i:1"><em>02</em><h3>Video Editing</h3><p>Creative editing, pacing, transitions and visual storytelling.</p></article>
-    <article class="card rv" style="--i:2"><em>03</em><h3>3D Art</h3><p>Interior modeling, materials, lighting and 3D visualization.</p></article>
-    <article class="card rv" style="--i:3"><em>04</em><h3>Animation</h3><p>Bringing ideas to life with smooth, engaging and creative animation.</p></article>
-  </div>
-</section>
-
-<section id="portfolio" class="section">
-  <div class="head">
-    <div><p class="label rv">My Work</p><h2 class="big rv">Selected <em>Projects</em></h2></div>
-    <div class="filters rv" style="--i:1">
-      <button type="button" class="filter-btn active" data-filter="all">All</button>
-      <button type="button" class="filter-btn" data-filter="graphic">Graphic Design</button>
-      <button type="button" class="filter-btn" data-filter="3d">3D Art</button>
+  <article class="work-card" data-category="graphic">
+    <img src="food-advertisement.jpg" alt="Food Advertisement">
+    <div class="work-info">
+      <h3>Food Advertisement</h3>
+      <p>Product Advertising</p>
     </div>
-  </div>
-  <div class="grid" id="grid"></div>
-  <p class="soon rv">More projects are on the way.</p>
-</section>
+  </article>
 
-<section id="contact" class="section">
-  <div class="contact rv">
-    <p class="label">Let's Connect</p>
-    <h2 class="big">Let's Create Something <em>Amazing!</em></h2>
-    <p class="muted">Have a project in mind or just want to say hello? I'd love to hear from you.</p>
-    <a href="mailto:anmolbaradwork@gmail.com" class="mail">anmolbaradwork@gmail.com <span>↗</span></a>
-    <div class="social c-social">
-      <a href="#" aria-label="Instagram">IG</a><a href="#" aria-label="Behance">Be</a><a href="#" aria-label="WhatsApp">WA</a>
+  <!-- 3D ART -->
+  <article class="work-card" data-category="3d">
+    <img src="interior-01.jpg" alt="3D Interior Visualization">
+    <div class="work-info">
+      <h3>Interior Visualization 01</h3>
+      <p>3D Interior Design</p>
     </div>
-  </div>
-</section>
-</main>
+  </article>
 
-<footer>
-  <span>© 2026 Anmol Barad. All Rights Reserved.</span>
-  <a href="#home" class="brand">AB<span>.</span></a>
-  <a href="#home">Designed &amp; Developed by Anmol Barad ↗</a>
-</footer>
+  <article class="work-card" data-category="3d">
+    <img src="interior-02.jpg" alt="3D Interior Visualization">
+    <div class="work-info">
+      <h3>Interior Visualization 02</h3>
+      <p>3D Interior Design</p>
+    </div>
+  </article>
 
-<div class="lightbox" id="lb"><img alt=""><button type="button" aria-label="Close">✕</button></div>
-<script src="scripts.js"></script>
-</body>
-</html>
+</div>
+
+<p class="soon rv">More projects are on the way.</p>
+```

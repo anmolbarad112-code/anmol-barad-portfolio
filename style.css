@@ -921,3 +921,21 @@ footer a:hover {color:var(--a)}
   font-family:"Southern Beach",cursive!important;
   font-weight:normal!important;
 }
+
+/* MOBILE VIDEO FULL SCREEN WIDTH */
+@media (max-width: 560px) {
+  .project video {
+    display: block;
+    width: 100% !important;
+    height: auto !important;
+    aspect-ratio: auto !important;
+    object-fit: contain !important;
+    max-width: 100%;
+    background: #000;
+  }
+
+  .project {
+    width: 100%;
+    overflow: hidden;
+  }
+}

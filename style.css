@@ -1021,3 +1021,34 @@ footer a:hover {
     transform: none;
   }
 }
+
+/* ANMOL BARAD - SINGLE LINE WHITE TEXT */
+
+.nav .brand,
+footer .brand {
+  display: inline-block !important;
+  color: #ffffff !important;
+  font-family: "Sora", sans-serif !important;
+  font-size: 22px !important;
+  font-weight: 800 !important;
+  letter-spacing: 1px !important;
+  white-space: nowrap !important;
+  width: max-content !important;
+  max-width: none !important;
+  line-height: 1 !important;
+  background: none !important;
+  -webkit-text-fill-color: #ffffff !important;
+}
+
+.nav .brand span,
+footer .brand span {
+  display: none !important;
+}
+
+@media (max-width: 480px) {
+  .nav .brand,
+  footer .brand {
+    font-size: 18px !important;
+    letter-spacing: 0 !important;
+  }
+}

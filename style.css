@@ -157,3 +157,18 @@ footer a:hover{color:var(--a)}
   font-family: "Southern Beach", cursive !important;
   font-weight: normal !important;
 }
+/* AI video click and cursor fix */
+.project video {
+  position: relative;
+  z-index: 2;
+  pointer-events: auto;
+  cursor: pointer;
+}
+
+.project .info {
+  pointer-events: none;
+}
+
+.project {
+  cursor: default;
+}

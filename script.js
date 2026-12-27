@@ -57,7 +57,9 @@ document.addEventListener("DOMContentLoaded", function () {
 
     /* ANIMATION SHOWREEL */
 
-    ["animation","showreel.mp4","Animation Showreel","Animation Showreel","video"]
+    ["animation","showreel.mp4","Animation Showreel","Animation Showreel","video"],
+
+    ["animation","Headphone Product Animation.mp4","Headphone Product Animation","Headphone Product Animation","video"]
   ];
 
 

@@ -57,8 +57,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
     /* ANIMATION SHOWREEL */
 
-    ["animation","Animation Showreel.mp4","Animation Showreel","Animation Showreel","video"]
-
+    ["animation","showreel.mp4","Animation Showreel","Animation Showreel","video"]
   ];
 
 

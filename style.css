@@ -1061,3 +1061,66 @@ footer .brand span {
   position: relative;
   z-index: 2;
 }
+/* =================================
+   AI FILM & ANIMATION VIDEO FIX
+   SAME SIZE - DESKTOP & MOBILE
+================================= */
+
+.project video {
+  display: block !important;
+  position: relative !important;
+  z-index: 2 !important;
+
+  width: 100% !important;
+  max-width: 100% !important;
+
+  height: auto !important;
+  aspect-ratio: 16 / 9 !important;
+
+  object-fit: contain !important;
+  background: #000 !important;
+
+  pointer-events: auto !important;
+  visibility: visible !important;
+}
+
+/* VIDEO CARD */
+
+.project:has(video) {
+  overflow: hidden;
+}
+
+/* VISIBLE PROJECT */
+
+.project.rv.in:not(.hide) {
+  opacity: 1;
+}
+
+/* FILTERED PROJECT */
+
+.project.hide {
+  display: none !important;
+}
+
+/* VIDEO TITLE */
+
+.project video + .info {
+  position: relative;
+  opacity: 1;
+  transform: none;
+  pointer-events: none;
+}
+
+/* MOBILE VIDEO */
+
+@media (max-width: 560px) {
+
+  .project video {
+    width: 100% !important;
+    height: auto !important;
+    aspect-ratio: 16 / 9 !important;
+    object-fit: contain !important;
+    background: #000 !important;
+  }
+
+}

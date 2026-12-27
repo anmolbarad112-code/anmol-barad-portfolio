@@ -55,11 +55,9 @@ document.addEventListener("DOMContentLoaded", function () {
     ["ai","The Bonds of Family – Emotional Short Film.mp4","The Bonds of Family – Emotional Short Film","The Bonds of Family – Emotional Short Film","video"],
 
 
-    /* =========================
-       ANIMATION SHOWREEL NEW
-    ========================= */
+    /* ANIMATION SHOWREEL */
 
-    ["animation","showreel.mp4","Animation Showreel","Animation Showreel","video"]
+    ["animation","Animation Showreel.mp4","Animation Showreel","Animation Showreel","video"]
 
   ];
 
